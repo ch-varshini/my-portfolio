@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | CH. VARSHINI</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;700&display=swap" rel="stylesheet">
+
+  <!-- Common CSS -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- EmailJS CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+
+  <!-- Common JS -->
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+
+  <h1 class="heading">Way to Contact Me</h1>
+
+  <div class="contact-box">
+
+    <label>Your Name:</label>
+    <input type="text" id="userName" placeholder="Enter your name..." required>
+
+    <label>Your Email:</label>
+    <input type="email" id="userEmail" placeholder="Enter your email..." required>
+
+    <label>Your Message:</label>
+    <textarea id="userMessage" placeholder="Write your message here..." required></textarea>
+
+    <button class="send-btn" onclick="sendMail()">Send</button>
+
+    <div class="success-message" id="successMsg">Message Sent Successfully ✔</div>
+    <div class="error-message" id="errorMsg">Failed to Send Message ❌</div>
+
+  </div>
+
+</body>
+</html>
